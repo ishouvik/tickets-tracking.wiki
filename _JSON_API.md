@@ -1,0 +1,1 @@
+This is page is for the JSON api responses on the app
