@@ -5,7 +5,7 @@ We use `Oauth2` protocol to authorise remote applications to connect the Rails a
 
 ### How to authorize a new app?
 - Login on the web interface of the Rails app
-- Navigate to `**Admin home** > **Applications** > **New Application**`
+- Navigate to **Admin home > Applications > New Application**
 - Fill up the form with proper information and create the Application
 - You would redirected to the Application `show` page which should have **Application Id** and **Secrect** credentials.
 - Use these information to authorize your app.
