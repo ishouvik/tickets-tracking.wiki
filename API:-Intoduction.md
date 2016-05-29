@@ -13,6 +13,7 @@ We use `Oauth2` protocol to authorise remote applications to connect the Rails a
 ### Oauth2 auth
 
 **Auth url**: `oauth/authorize`
+
 **Access Token URL**: `oauth/token`
 
 | Params | Location | Description | 
