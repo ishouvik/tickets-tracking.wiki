@@ -1,5 +1,4 @@
-# Introduction
-API is built using REST principles which ensures predictable URLs that make writing applications easy. This API follows HTTP rules, so a wide range of HTTP clients can be used to interact with the API.
+API is built using `REST` principles which ensures predictable URLs that make writing applications easy. This API follows HTTP rules, so a wide range of HTTP clients can be used to interact with the API.
 
 
 ## App Authorization
