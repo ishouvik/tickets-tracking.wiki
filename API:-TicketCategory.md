@@ -1,4 +1,4 @@
-Create categories for Tickets or issues. Every category **has many** `TicketItem`
+Create categories for Tickets or issues. Every category **has many** `TicketItem`.
 
 # Usage TL;DR
 
