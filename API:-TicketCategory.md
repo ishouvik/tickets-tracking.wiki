@@ -1,9 +1,10 @@
 Create categories for Tickets or issues. Every category **has many** `TicketItem`.
 
 ## Resource Information
-|---|---|
+| | |
+|:---|:---:|
 | Response formats | JSON |
-| Requires authentication? | | Yes |
+| Requires authentication? | Yes |
 
 
 ## Usage TL;DR
