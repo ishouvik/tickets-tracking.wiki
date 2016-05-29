@@ -10,7 +10,7 @@ Get a list of all categories
 ### POST /tickets/categories/
 Create new category
 
-***Params***:
+***Attributes***:
 - `ticket_category[name]`:`string`
 - `ticket_category[slug]`:`string`
 - `ticket_category[description]`:`text`
@@ -25,7 +25,7 @@ Category show page
 ### PATCH /tickets/categories/:slug
 Update category
 
-***Params***:
+***Attributes***:
 - `ticket_category[name]`:`string`
 - `ticket_category[slug]`:`string`
 - `ticket_category[description]`:`text`
