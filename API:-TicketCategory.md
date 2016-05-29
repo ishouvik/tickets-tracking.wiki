@@ -4,7 +4,7 @@ Create categories for Tickets or issues. Every category **has many** `TicketItem
 | | |
 |:---|:---:|
 | Response formats | JSON |
-| Requires authentication? | Yes |
+| Requires User authentication? | Yes |
 
 
 ## Resource Attributes
