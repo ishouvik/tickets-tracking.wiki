@@ -1,7 +1,7 @@
 API is built using `REST` principles which ensures predictable URLs that make writing applications easy. This API follows HTTP rules, so a wide range of HTTP clients can be used to interact with the API.
 
 ## App Authorization
-We use `Oauth2` protocol to authorise remote applications to connect the Rails app via API with Rails [Doorkeeper](https://github.com/doorkeeper-gem/doorkeeper) gem
+We use `Oauth2` protocol to authorise remote applications to connect the Rails app via API with Rails [Doorkeeper](https://github.com/doorkeeper-gem/doorkeeper) gem.
 
 ## Registering a new app
 - Login on the web interface of the Rails app
@@ -22,7 +22,7 @@ We use `Oauth2` protocol to authorise remote applications to connect the Rails a
 By default this authorization token does not expire to let the registered apps connect to the API source seamlessly. You can change this behaviour on `config/initializers/doorkeeper.rb` 
 
 ## User Authentication
-We use [Devise Token Auth](https://github.com/lynndylanhurley/devise_token_auth) gem to validate token based authentication for user accounts. The 
+We use [Devise Token Auth](https://github.com/lynndylanhurley/devise_token_auth) gem to validate token based authentication for user accounts. 
 
 | Params | Location | Description | 
 |--------|:--------:|:------------|
