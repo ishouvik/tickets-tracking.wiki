@@ -14,9 +14,9 @@ By default this authorization token does not expire to let the registered apps c
 ## User Authentication
 We use [Devise Token Auth](https://github.com/lynndylanhurley/devise_token_auth) gem to validate token based authentication for user accounts. The 
 
-| Parameter | Description | Location |
-|-----------|:-----------:|---------:|
-| uid | User email | Header |
-| access-token | Unique auth token generated with every single request made via API | Header
-| client | Remote app client | Header |
-| expiry | Token expiration timestamp | Header
+| Parameter | Location | Description | 
+|-----------|:--------:|:------------|
+| uid | Header | User email |
+| access-token | Header | Unique auth token generated with every single request made via API 
+| client | Header | Remote app client |
+| expiry | Header | Token expiration timestamp |
