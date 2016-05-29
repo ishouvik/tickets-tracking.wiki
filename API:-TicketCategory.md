@@ -5,8 +5,8 @@ Create categories for Tickets or issues. Every category has many categories
 
 | Path | Method | Params | Description |
 |:----:|:------:|:------:|:------------|
-| `/` |  GET  | - | Get a list of all categories |
-| `/` |  POST | `name`:`string`, `slug`:`string`, `description`:`text` | Create new category |
-|  `/:slug` | GET | - | Get one category |
-| `/:slug` | PATCH | `name`:`string`, `slug`:`string`, `description`:`text` | Update Category |
-| `/:slug` | DELETE | - | Delete category |
+| `/tickets/categories/` |  GET  | - | Get a list of all categories |
+| `/tickets/categories/` |  POST | `name`:`string`, `slug`:`string`, `description`:`text` | Create new category |
+|  `/tickets/categories/:slug` | GET | - | Get one category |
+| `/tickets/categories/:slug` | PATCH | `name`:`string`, `slug`:`string`, `description`:`text` | Update Category |
+| `/tickets/categories/:slug` | DELETE | - | Delete category |
