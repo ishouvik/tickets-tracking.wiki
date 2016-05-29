@@ -11,10 +11,8 @@ We use `Oauth2` protocol to authorise remote applications to connect the Rails a
 - Use these information to authorize your app.
 
 ### Oauth2 auth
-
-**Auth URL**: `oauth/authorize`
-
-**Access Token URL**: `oauth/token`
+- **Auth URL**: `oauth/authorize`
+- **Access Token URL**: `oauth/token`
 
 | Params | Location | Description | 
 |--------|:--------:|:------------|
@@ -35,5 +33,5 @@ We use [Devise Token Auth](https://github.com/lynndylanhurley/devise_token_auth)
 
 
 ## API Path
-APIs for all resources are available under the `/api/:version/` namespace.
-For example the `GET` method for `tickets/categories` for API **version 1** would be accessible from `api/v1/tickets/categories`
+- APIs for all resources are available under the `/api/:version/` namespace.
+- For example the `GET` method for `tickets/categories` for API **version 1** would be accessible from `api/v1/tickets/categories`
