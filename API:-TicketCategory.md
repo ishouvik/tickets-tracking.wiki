@@ -6,8 +6,9 @@ Create categories for Tickets or issues. Every category **has many** `TicketItem
 Get a list of all categories
 
 ### POST /tickets/categories/
-⋅⋅⋅Create new category
-⋅⋅⋅***Params***:
+Create new category
+
+***Params***:
 - `ticket_category[name]`:`string`
 - `ticket_category[slug]`:`string`
 - `ticket_category[description]`:`text`
@@ -16,8 +17,9 @@ Get a list of all categories
 Category show page
 
 ### PATCH /tickets/categories/:slug
-⋅⋅⋅Update category
-⋅⋅⋅***Params***:
+Update category
+
+***Params***:
 - `ticket_category[name]`:`string`
 - `ticket_category[slug]`:`string`
 - `ticket_category[description]`:`text`
