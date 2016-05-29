@@ -7,6 +7,13 @@ Create categories for Tickets or issues. Every category **has many** `TicketItem
 | Requires authentication? | Yes |
 
 
+## Resource Attributes
+| Attribute | Type | Validation |
+|:----------|:----:|:----------:|
+|  ticket_category[name] |  STRING | REQUIRED |
+|  ticket_category[slug] |  STRING | REQUIRED |
+|  ticket_category[description] |  STRING | OPTIONAL |
+
 ## Usage TL;DR
 
 ### GET /tickets/categories/
@@ -17,11 +24,6 @@ Get a list of all categories
 ### POST /tickets/categories/
 Create new category
 
-***Attributes***:
-- `ticket_category[name]`:`string`
-- `ticket_category[slug]`:`string`
-- `ticket_category[description]`:`text`
-
 ---
 
 ### GET /tickets/categories/:slug
@@ -31,11 +33,6 @@ Category show page
 
 ### PATCH /tickets/categories/:slug
 Update category
-
-***Attributes***:
-- `ticket_category[name]`:`string`
-- `ticket_category[slug]`:`string`
-- `ticket_category[description]`:`text`
 
 ---
 
