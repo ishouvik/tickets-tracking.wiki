@@ -4,9 +4,9 @@ API is built using `REST` principles which ensures predictable URLs that make wr
 ## App Authorization
 We use `Oauth2` protocol to authorise remote applications to connect the Rails app via API with Rails [Doorkeeper](https://github.com/doorkeeper-gem/doorkeeper) gem
 
-| Parameter | Description | Location |
-|-----------|:-----------:|---------:|
-| Authorization | Oauth2 access token | Header |
+| Parameter | Location | Description | 
+|-----------|:--------:|:------------|
+| Authorization | Header | Oauth2 access token |
 
 
 By default this authorization token does not expire to let the registered apps connect to the API source seamlessly. You can change this behaviour on `config/initializers/doorkeeper.rb` 
