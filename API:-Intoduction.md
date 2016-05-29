@@ -27,7 +27,7 @@ We use [Devise Token Auth](https://github.com/lynndylanhurley/devise_token_auth)
 | Params | Location | Description | 
 |--------|:--------:|:------------|
 | uid | Header | User email |
-| access-token | Header | Unique auth token generated with every single request made via API 
+| access-token | Header | Unique auth token generated with every API request
 | client | Header | Remote app client |
 | expiry | Header | Token expiration timestamp |
 
