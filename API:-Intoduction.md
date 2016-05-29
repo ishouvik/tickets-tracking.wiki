@@ -1,8 +1,14 @@
 API is built using `REST` principles which ensures predictable URLs that make writing applications easy. This API follows HTTP rules, so a wide range of HTTP clients can be used to interact with the API.
 
-
 ## App Authorization
 We use `Oauth2` protocol to authorise remote applications to connect the Rails app via API with Rails [Doorkeeper](https://github.com/doorkeeper-gem/doorkeeper) gem
+
+### How to authorize a new app?
+- Login on the web interface of the Rails app
+- Navigate to `**Admin home** > **Applications** > **New Application**`
+- Fill up the form with proper information and create the Application
+- You would redirected to the Application `show` page which should have **Application Id** and **Secrect** credentials.
+- Use these information to authorize your app.
 
 | Params | Location | Description | 
 |--------|:--------:|:------------|
