@@ -1,1 +1,1 @@
-Welcome to the tickets-tracking wiki!
+Welcome to the Tickets Tracking app wiki. Please, check the wiki pages before raising a new issue.
