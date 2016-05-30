@@ -30,8 +30,3 @@ We use [Devise Token Auth](https://github.com/lynndylanhurley/devise_token_auth)
 | access-token | Header | Unique auth token generated with every API request
 | client | Header | Remote app client |
 | expiry | Header | Token expiration timestamp |
-
-
-## API Namespace and Versioning
-- APIs for all resources are available under the `/api/:version/` namespace.
-- For example the `GET` method for `tickets/categories` for API **version 1** would be accessible from `api/v1/tickets/categories`
